@@ -45,8 +45,8 @@ public class Order {
 
         System.out.println("\n===== ORDER =====");
 
-        System.out.println("Customer VAT: "
-                + customer.getVatNumber());
+       System.out.println("Customer AFM: "
+        + customer.getAfm());
 
         System.out.println("Document Type: "
                 + documentType);
